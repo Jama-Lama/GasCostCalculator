@@ -1,3 +1,5 @@
 <Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="ClassLibrary/GasCostCalculator.ClassLibrary.csproj" Id="999c561a-0345-445f-8eaf-788f153b7318" />
   <Project Path="GasCostCalculator.UI/GasCostCalculator.UI.csproj" />
 </Solution>
